@@ -1,0 +1,4 @@
+[project]
+name = "mojun"
+version = "0.1.0"
+description = "mojun: compact log utility for latency p99 (python)"
